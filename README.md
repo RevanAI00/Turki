@@ -1,32 +1,40 @@
-# Revan 🐦‍⬛
+<div align="center">
 
-**Raven-inspired digital identity | AI, Web & Automation**
+# R E V A N
 
-I enjoy building practical web applications, experimenting with AI-powered workflows, and learning how to deploy and maintain reliable software.
+**AI · Web Development · Automation**
 
-## What I'm exploring
+*Think beyond. Build differently.*
 
-- Python and web development
-- Cloud deployment and automation
-- REST APIs and data processing
-- AI-assisted development
-- Technical SEO and digital products
+[GitHub profile](https://github.com/RevanAI00)
 
-## Technologies
-
-`Python` · `HTML` · `CSS` · `JavaScript` · `Git` · `GitHub` · `Render`
-
-## Project structure
-
-This repository contains personal development experiments and web application prototypes. Project-specific source code is organized in its own subdirectory.
-
-## Development principles
-
-- Keep code readable and maintainable.
-- Document setup and usage clearly.
-- Protect credentials and personal information.
-- Test changes before deployment.
+</div>
 
 ---
 
-**Revan** · Saudi Arabia
+## About
+
+I build and experiment with practical digital tools, web applications, and AI-assisted workflows. My focus is learning by building, improving reliability, and keeping projects simple and maintainable.
+
+## Focus areas
+
+- AI-assisted development and workflow automation
+- Python, REST APIs, and data processing
+- Responsive web interfaces
+- Cloud deployment and technical SEO
+
+## Technology interests
+
+`Python` · `JavaScript` · `HTML` · `CSS` · `Git` · `GitHub` · `Render`
+
+## Repository
+
+This repository is a workspace for personal software projects and experiments. Project source code is organized into dedicated folders.
+
+## Principles
+
+Readable code. Clear documentation. Responsible data handling. Reliable deployments.
+
+---
+
+**REVAN** — Raven-inspired digital identity.
