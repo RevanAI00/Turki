@@ -1,5 +1,6 @@
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
 from html import unescape
 from datetime import datetime, timezone
 import json, os, re, time, threading
@@ -42,13 +43,17 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Cache-Control','no-store')
         self.send_header('Content-Length',str(len(body)))
         self.end_headers()
-        self.wfile.write(body)
+        if self.command != 'HEAD':
+            self.wfile.write(body)
+    def do_HEAD(self):
+        self.do_GET()
     def do_GET(self):
-        if self.path=='/':
+        path = urlsplit(self.path).path
+        if path in ('/', '/index.html'):
             self.send(PAGE.encode(),'text/html; charset=utf-8')
-        elif self.path=='/healthz':
+        elif path=='/healthz':
             self.send(b'OK','text/plain')
-        elif self.path=='/api/numbers':
+        elif path=='/api/numbers':
             try:
                 self.send(json.dumps(numbers(),ensure_ascii=False).encode(),'application/json; charset=utf-8')
             except Exception:
