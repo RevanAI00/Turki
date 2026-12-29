@@ -1,4 +1,6 @@
-# Hi, I'm Turki Hakami 👋
+# Revan 🐦‍⬛
+
+**Raven-inspired digital identity | AI, Web & Automation**
 
 I enjoy building practical web applications, experimenting with AI-powered workflows, and learning how to deploy and maintain reliable software.
 
@@ -27,4 +29,4 @@ This repository contains personal development experiments and web application pr
 
 ---
 
-**Turki Hakami** · Saudi Arabia
+**Revan** · Saudi Arabia
